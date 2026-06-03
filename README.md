@@ -7,7 +7,14 @@ There are two deliverables for this individual assignment. Please submit the fol
 2. [Plotting Data](#plotting-data)
 
 ## Pretty Plot
-A 
+Create a program named `pretty_plot.py` that repeatedly multiplies a matrix by a point and plots the results.
+
+Start with a 2D point, $(x,y)$. This point can be represented as a vector: $`v= \begin{bmatrix} x \\ y \end{bmatrix}`$. There is also defined a 2x2 matrix, $`M= \begin{bmatrix} a & b \\ c & d \end{bmatrix}`$. Computing the matrix product of $M$ with $v$ will give a new point $v'$: $v'=Mv$. Then, (matrix) multiply the matrix $M$ by the new point $v'$, to get another point, i.e. $v"=Mv'$. This can go on indefinitely, creating a long sequence of points.
+
+Your program should use `numpy` to create a matrix and a point. Begin with the point $(0,1)$ and the matrix: $`\begin{bmatrix} 1.02 & 0.095 \\ -0.095 & 1.02 \end{bmatrix}`$. Then, (matrix) multiply the matrix by the point to get a new point. Repeat for a total of 250 times. Have your program plot the data points using `matplotlib`. Be sure to label the x and y axes, and include a title. Your title should give a brief description of the shape that the points "trace" out.
+
+**Note:** the purpose of this activity is to get practice with `numpy`, so you should use `numpy` for your operations, even if you find it easier to perform this computation a different way. 
+
 
 ## Plotting Data
 A
