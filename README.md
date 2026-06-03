@@ -17,7 +17,7 @@ Your program should use `numpy` to create a matrix and a point. Begin with the p
 
 
 ## Plotting Data
-This program will be a follow-on to the [Lab Topic 11 individual activity Weather data](https://github.com/tamu-edu-students/engr-102-lab-11-individual#weather-data). In that assignment, you read in weather data from the file `WeatherDataCLL.csv` which is also posted with this assignment.
+This program will be a follow-on to the [Lab Topic 11 individual activity Weather data](https://github.com/tamu-edu-students/engr-102-lab-11-individual#weather-data). In that assignment, you read in weather data from the file `WeatherDataCLL.csv` which is also [posted with this assignment](WeatherDataCLL.csv).
 
 Write a program named `plotting_data.py` to (again) read in weather data from the same file and plot the data in a set of graphs described below. You may re-use code from the previous assignment for reading in data from a file. Using `matplotlib`, create the following 4 graphs (on separate windows).
 
@@ -25,11 +25,15 @@ See the example plots below. Your plots do **NOT** have to look exactly the same
 
 1. Create a **line graph** that shows both the average wet bulb temperature and average pressure plotted over the period of time. Both lines should be plotted on the same graph, with date on the x-axis, and different y axes for the two different measurements.
    - *Do not spend time dealing with "date data type." Just consider the dates in the data to be strings, or, you may simply consider the days as integers for plotting.*
-3. Create a **histogram** of the average wind speed. The x axis should cover a reasonable range of average wind speeds, and the y axis should show the number of days that had an average wind speed in the specific range.
-4. Create a **scatterplot** indicating the relationship (or lack thereof) between average relative humidity and average dew point (one on each axis).
-5. Create a **bar chart**, with one bar per calendar month (each month from all 10 years), showing the mean average temperature for each month, along with lines indicating the highest high temperature, the lowest low temperature, and the mean total precipitation from that month.
+   - ![plot of average wet bulb temperature and average pressure](lab_12i_plot1.png)
+2. Create a **histogram** of the average wind speed. The x axis should cover a reasonable range of average wind speeds, and the y axis should show the number of days that had an average wind speed in the specific range.
+   - ![histogram of average wind speed](lab_12i_plot2.png)
+3. Create a **scatterplot** indicating the relationship (or lack thereof) between average relative humidity and average dew point (one on each axis).
+   - ![plot of average relative humidity and dew point](lab_12i_plot3.png)
+4. Create a **bar chart**, with one bar per calendar month (each month from all 10 years), showing the mean average temperature for each month, along with lines indicating the highest high temperature, the lowest low temperature, and the mean total precipitation from that month.
    - Note: You may want to create new lists of data, and you may also find it useful to use the `max`/`min`/`sum` functions on lists.
    - This is a great problem to practice using dictionaries!
+   - ![plot of temperature and precipitation by month](lab_12i_plot4.png)
 
 
 ## Frequently Asked Questions
