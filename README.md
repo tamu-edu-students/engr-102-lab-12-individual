@@ -45,10 +45,11 @@ See the example plots below. Your plots do **NOT** have to look exactly the same
 
 4. **Activity 2 how do I plot on two different y axes?** You can use Matplotlib's `twinx()` method to plot on 2 different y axes that share the same x axis. [This page is a great example](https://matplotlib.org/stable/gallery/axes_grid1/parasite_simple.html#sphx-glr-gallery-axes-grid1-parasite-simple-py) of how to do it. [This is another good example](https://matplotlib.org/stable/gallery/subplots_axes_and_figures/two_scales.html#sphx-glr-gallery-subplots-axes-and-figures-two-scales-py).
 
-5. **Activity 2 how do I make a histogram with a specified range between values? My graph has too many/few bars.** Histograms usually have a fixed width in their ranges (all bins have the same width). In Matplotlib, you can use the `plt.hist()` function (for a histogram) where the first argument is your data (a list of values) and the second is the number of bins (an integer). Something like this:<br>
-`plt.hist(data, bins)`<br>
-In the `hist()` function, bins can be either an integer (Matplotlib will create that many bins for you) or a list of numbers that define the left and right bounds of your ranges. If you want to create a specific start and end range on your bins, an easy way to do that is to use NumPy's `np.linspace()` function like this:<br>
-`bins = np.linspace(start, end, number_of_bins + 1)`
+5. **Activity 2 how do I make a histogram with a specified range between values? My graph has too many/few bars.** Histograms usually have a fixed width in their ranges (all bins have the same width). In Matplotlib, you can use the `plt.hist()` function (for a histogram) where the first argument is your data (a list of values) and the second is the number of bins (an integer). Something like this:<br><br>
+`plt.hist(data, bins)`<br><br>
+In the `hist()` function, bins can be either an integer (Matplotlib will create that many bins for you) or a list of numbers that define the left and right bounds of your ranges. If you want to create a specific start and end range on your bins, an easy way to do that is to use NumPy's `np.linspace()` function like this:<br><br>
+`bins = np.linspace(start, end, number_of_bins + 1)`<br><br>
+The plot above uses 30 bins.
 
 Have a question you don't see here? Email your instructor!
 
